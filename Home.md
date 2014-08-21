@@ -67,3 +67,10 @@ You should see an entry with ID: fffe:0002
 `ls -lR /dev/bus/usb`
 
 You should see a device file with group usrp and mode crw-rw----
+
+
+# Installation on OS/X
+Gnuradio installed using Macports as discussed in http://gnuradio.org/redmine/projects/gnuradio/wiki/MacInstall
+
+export PYTHONPATH=/opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/
+export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages/
