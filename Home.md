@@ -6,6 +6,8 @@ Install Ubuntu and update the system by
 Install GRC from Synaptics: 
 `sudo apt-get install gnuradio`
 
+Testing on two different computers has shown that different versions of GNU Radio can be installed, for no apparent reason. On the first computer, version 3.7.2-2 was installed. On the second, version 3.7.2-1 was installed.
+
 In some cases there appears to be some missing packages which are not included in the installation. Therefore, it is necessary to install these manually. The instructions are given in http://gnuradio.org/redmine/projects/gnuradio/wiki/UbuntuInstall 
 
 Run the command (Note: for Ubuntu 13.10, some package versions might have changed):
@@ -72,5 +74,8 @@ You should see a device file with group usrp and mode crw-rw----
 # Installation on OS/X
 Gnuradio installed using Macports as discussed in http://gnuradio.org/redmine/projects/gnuradio/wiki/MacInstall
 
+If a popup is presented when starting grc, the python path variable must be set properly. For the present case, the following is found to work by adding these two lines to the .profiles file.
+```
 export PYTHONPATH=/opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages/
+```
