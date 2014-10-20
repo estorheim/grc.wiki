@@ -1,14 +1,12 @@
 #### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 64-bits
 
-Install Ubuntu and update the system by 
+Install Ubuntu, open a termina, and update the system by 
 `sudo apt-get update && sudo apt-get upgrade`
 
-Install GRC from Synaptics: 
+Install GRC from the package manager: 
 `sudo apt-get install gnuradio`
 
-Testing on two different computers has shown that different versions of GNU Radio can be installed, for no apparent reason. On the first computer, version 3.7.2-2 was installed. On the second, version 3.7.2-1 was installed.
-
-In some cases there appears to be some missing packages which are not included in the installation. Therefore, it is necessary to install these manually. The instructions are given in http://gnuradio.org/redmine/projects/gnuradio/wiki/UbuntuInstall 
+This should install a fully functional version. However, in some cases there appears to be some missing packages which are not included in the installation. Therefore, it is necessary to install these manually. The instructions are given in http://gnuradio.org/redmine/projects/gnuradio/wiki/UbuntuInstall 
 
 Run the command (Note: for Ubuntu 13.10, some package versions might have changed):
 
