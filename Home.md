@@ -1,4 +1,4 @@
-#### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 64-bits
+#### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 (64-bit)
 
 Install Ubuntu, open a termina, and update the system by 
 `sudo apt-get update && sudo apt-get upgrade`
