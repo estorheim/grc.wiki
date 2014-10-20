@@ -34,7 +34,7 @@ sudo bash -c 'echo "deb http://files.ettus.com/binaries/uhd_stable/repo/uhd/ubun
 
 
 ***
-#### Fixing the USB driver
+#### Fix the USB driver
 If a USB device is used, such as the Ettus USRP1 is used, the driver must have root access. This is described in http://gnuradio.org/redmine/projects/gnuradio/wiki/UdevConfig and repeated here for reference.
 
 If you're using UHD, you've probably done something like this already. This is really only necessary when using a USRP1 with the deprecated libusrp.
@@ -77,3 +77,6 @@ If a popup is presented when starting grc, the python path variable must be set 
 export PYTHONPATH=/opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages/
 ```
+
+# Installation on Microsoft Windows
+The recommended way to install GRC on Windows is to use a Linux installation on a virtual machine, such as VMWare player (recommended) or Virtualbox.
