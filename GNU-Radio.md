@@ -12,6 +12,9 @@ The installation procedure is outlined in the following:
 
 Note: It is not advised to update the system with the `sudo apt-get update && sudo apt-get upgrade` commands as the dependencies for GRC might break. This, in turn, requires a rebuild of GRC.
 
+Figure 1 shows a picture of GRC running on the Raspberry Pi 2 B+.
+![](https://github.com/estorheim/grc/blob/master/raspbian_grc.png)
+
 #### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 (64-bit)
 
 Install Ubuntu, open a termina, and update the system by 
