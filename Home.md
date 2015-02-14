@@ -1,3 +1,14 @@
+#### GNUradio on the Raspberry Pi
+GNU Radio Companion can be installed on the Raspberry Pi in several different ways. However, the best method found so far is as follows:
+
+1. Download the image from [here](http://garethhayes.net/gnu-radio-for-raspberry-pi/)
+2. Write the image to a micro SD-card (equal or larger to 8 GB)
+3. Boot the image, log in, and run sudo raspi-config
+4. Select "Expand the filesystem" to use all available space on the card
+5. Reboot, login and run sudo rpi-update. This will update the firmware so that the card works with the Raspberry Pi Model 2 B+
+6. Reboot, login and run gnuradio-companion from the terminal (LXTerminal) to start GRC
+
+
 #### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 (64-bit)
 
 Install Ubuntu, open a termina, and update the system by 
