@@ -1,13 +1,13 @@
 #### GNU Radio on the Raspberry Pi
-GNU Radio Companion (GRC) can be installed on the Raspberry Pi in several different ways. One method is to compile GRC from source. This is however a time-consuming process and it is not a guaranteed success. An alternative method is to download an image of Raspbian with GRC already installed, compiled from source.  This has been verified for both the model B+ and the version 2 B+. 
+GNU Radio Companion (GRC) can be installed on the Raspberry Pi (RPi) in several different ways. One method is to compile GRC from source. This is however a time-consuming process and it is not a guaranteed success. An alternative method is to download an image of Raspbian with GRC already installed, compiled from source.  This has been verified for both the model B+ and the new RPi 2 model B. 
 
 The installation procedure is outlined in the following:
 
 1. Download the image from [here](http://garethhayes.net/gnu-radio-for-raspberry-pi/)
-2. Write the image to a micro SD-card (equal or larger to 8 GB)
+2. Write the image to a micro SD-card (with size equal to or larger than 8 GB, preferably class 10)
 3. Boot the image, log in, and run `sudo raspi-config`
 4. Select "Expand the filesystem" to use all available space on the card
-5. Reboot, login and run `sudo rpi-update`. This will update the firmware so that the card works with the Raspberry Pi Model 2 B+
+5. Reboot, login and run `sudo rpi-update`. This will update the firmware so that the card works with the Raspberry Pi 2 Model B
 6. Reboot, login and run `gnuradio-companion` from the terminal (LXTerminal) to start GRC
 
 Note: It is not advised to update the system with the `sudo apt-get update && sudo apt-get upgrade` commands as the dependencies for GRC might break. This, in turn, requires a rebuild of GRC.
