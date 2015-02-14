@@ -1,4 +1,4 @@
-#### GNU Radio on the Raspberry Pi
+### GNU Radio on the Raspberry Pi
 GNU Radio Companion (GRC) can be installed on the Raspberry Pi (RPi) in several different ways. One method is to compile GRC from source. This is however a time-consuming process and it is not a guaranteed success. An alternative method is to download an image of Raspbian with GRC already installed, compiled from source.  This has been verified for both the model B+ and the new RPi 2 model B. 
 
 The installation procedure is outlined in the following:
@@ -15,7 +15,7 @@ Note: It is not advised to update the system with the `sudo apt-get update && su
 Figure 1 shows a picture of GRC running on the Raspberry Pi 2 mode B.
 ![](https://github.com/estorheim/grc/blob/master/raspbian_grc.png)
 
-#### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 (64-bit)
+### Installation of GNU Radio Companion (GRC) and the UHD driver on Ubuntu 14.04 (64-bit)
 
 Install Ubuntu, open a terminal, and update the system by 
 `sudo apt-get update && sudo apt-get upgrade`
@@ -86,7 +86,7 @@ You should see an entry with ID: fffe:0002
 You should see a device file with group usrp and mode crw-rw----
 
 
-# Installation on OS/X
+### Installation on OS/X
 Gnuradio installed using Macports as discussed in http://gnuradio.org/redmine/projects/gnuradio/wiki/MacInstall
 
 If a popup is presented when starting grc, the python path variable must be set properly. For the present case, the following is found to work by adding these two lines to the .profiles file.
@@ -95,5 +95,5 @@ export PYTHONPATH=/opt/local/Library/Frameworks/Python.framework/Versions/2.7/li
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages/
 ```
 
-# Installation on Microsoft Windows
+### Installation on Microsoft Windows
 The recommended way to install GRC on Windows is to use a Linux installation on a virtual machine, such as VMWare player (recommended) or Virtualbox.
