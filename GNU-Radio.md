@@ -5,10 +5,10 @@ The installation procedure is outlined in the following:
 
 1. Download the image from [here](http://garethhayes.net/gnu-radio-for-raspberry-pi/)
 2. Write the image to a micro SD-card (with size equal to or larger than 8 GB, preferably class 10)
-3. Boot the image, log in, and run `sudo raspi-config`
+3. Boot the RPi, log in to Raspbian, and run `sudo raspi-config`
 4. Select "Expand the filesystem" to use all available space on the card
 5. Reboot, login and run `sudo rpi-update`. This will update the firmware so that the card works with the Raspberry Pi 2 Model B
-6. Reboot, login and run `gnuradio-companion` from the terminal (LXTerminal) to start GRC
+6. Reboot, login, start the window manager (`startx`), and run `gnuradio-companion` from the terminal (LXTerminal) to start GRC
 
 Note: It is not advised to update the system with the `sudo apt-get update && sudo apt-get upgrade` commands as the dependencies for GRC might break. This, in turn, requires a rebuild of GRC.
 
