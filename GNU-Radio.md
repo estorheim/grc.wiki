@@ -1,4 +1,4 @@
-#### GNUradio on the Raspberry Pi
+#### GNU Radio on the Raspberry Pi
 GNU Radio Companion can be installed on the Raspberry Pi in several different ways. One method is to compile GRC from source. This is however a time-consuming process and it is not a guaranteed success. An alternative method is to download an image of Raspbian with GRC already installed, compiled from source.  This has been verified for both the model B+ and the version 2 B+. 
 
 The installation procedure is outlined in the following:
